@@ -22,4 +22,10 @@
         tools:layout_editor_absoluteX="168dp"
         tools:layout_editor_absoluteY="166dp" />
 
+    <androidx.constraintlayout.helper.widget.Layer
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:layout_editor_absoluteX="119dp"
+        tools:layout_editor_absoluteY="296dp" />
+
 </androidx.constraintlayout.widget.ConstraintLayout>
